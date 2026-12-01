@@ -16,7 +16,7 @@ jobs:
 
       - name: Extract Android project
         run: |
-          unzip -o SRM_ORI_V2_Project.zip
+          unzip -o SRM_ORI_V2_Standalone.zip
           ls -la
 
       - name: Set up Java 17
